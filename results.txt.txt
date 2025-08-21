@@ -1,0 +1,18 @@
+Logistic Regression Accuracy:0.975
+Logistic Regression Accuracy:0.975
+Logistic Regression Accuracy:0.975
+Logistic Regression Accuracy:0.975
+SVM Accuracy: 0.9861111111111112
+Random Forest Accuracy: 0.9722222222222222
+KNN Accuracy: 0.9861111111111112
+SVM Accuracy: 0.99
+Random Forest Accuracy: 0.97
+KNN Accuracy: 0.99
+SVM Accuracy: 98.61
+Random Forest Accuracy: 96.94
+KNN Accuracy: 98.61
+Logistic Regression Accuracy:97.5
+Logistic Regression Accuracy:97.5
+SVM Accuracy: 98.61
+Random Forest Accuracy: 97.22
+KNN Accuracy: 98.61
